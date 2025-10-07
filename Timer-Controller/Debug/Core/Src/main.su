@@ -1,0 +1,14 @@
+../Core/Src/main.c:99:13:buzzer_start	24	static
+../Core/Src/main.c:108:13:buzzer_service	16	static
+../Core/Src/main.c:133:16:read_btn	32	static
+../Core/Src/main.c:145:13:relay_hw_on	8	static
+../Core/Src/main.c:150:13:relay_hw_off	8	static
+../Core/Src/main.c:157:13:start_timer	16	static
+../Core/Src/main.c:167:13:stop_timer	8	static
+../Core/Src/main.c:177:17:compute_var_interval_ms	48	static
+../Core/Src/main.c:187:13:hour_beep_pattern	24	static
+../Core/Src/main.c:195:6:app_service	16	static
+../Core/Src/main.c:337:5:main	8	static
+../Core/Src/main.c:389:6:SystemClock_Config	72	static
+../Core/Src/main.c:429:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:472:6:Error_Handler	4	static,ignoring_inline_asm

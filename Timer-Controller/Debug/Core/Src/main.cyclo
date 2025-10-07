@@ -1,0 +1,14 @@
+../Core/Src/main.c:99:13:buzzer_start	1
+../Core/Src/main.c:108:13:buzzer_service	6
+../Core/Src/main.c:133:16:read_btn	3
+../Core/Src/main.c:145:13:relay_hw_on	1
+../Core/Src/main.c:150:13:relay_hw_off	1
+../Core/Src/main.c:157:13:start_timer	2
+../Core/Src/main.c:167:13:stop_timer	1
+../Core/Src/main.c:177:17:compute_var_interval_ms	3
+../Core/Src/main.c:187:13:hour_beep_pattern	3
+../Core/Src/main.c:195:6:app_service	29
+../Core/Src/main.c:337:5:main	1
+../Core/Src/main.c:389:6:SystemClock_Config	3
+../Core/Src/main.c:429:13:MX_GPIO_Init	1
+../Core/Src/main.c:472:6:Error_Handler	1
